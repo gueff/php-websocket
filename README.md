@@ -37,7 +37,7 @@ https://github.com/bloatless/php-websocket
 
 Install the package using composer:
 
-`composer require bloatless/php-websocket`
+`composer require gueff/php-websocket`
 
 ---
 
