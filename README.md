@@ -1,12 +1,14 @@
-<p align="center">
-    <img src="https://bloatless.org/img/logo.svg" width="60px" height="80px">
-</p>
+# php-websockets
 
-<h1 align="center">Bloatless PHP WebSockets</h1>
+_Simple WebSocket server implemented in PHP._
 
-<p align="center">
-    Simple WebSocket server implemented in PHP.
-</p>
+This is a fork of https://github.com/michelmelo/php-websocket  
+which is based on the github repository Bloatless PHP WebSockets    
+https://github.com/bloatless/php-websocket
+
+---
+
+## Overview
 
 - [Installation](#installation)
     - [Requirements](#requirements)
@@ -21,11 +23,13 @@
 - [Alternatives](#alternatives)
 - [License](#license)
 
+---
+
 ## Installation
 
 ### Requirements
 
-* PHP >= 7.4
+* PHP >= 8
 * ext-json
 * ext-sockets
 
@@ -34,6 +38,8 @@
 Install the package using composer:
 
 `composer require bloatless/php-websocket`
+
+---
 
 ## Usage
 
@@ -165,6 +171,8 @@ This javascript connects to the chat application on your server and prints all i
 
 A better example of the chat client can be found in: [examples/public/chat.html](examples/public/chat.html)
 
+---
+
 ## Intended use and limitations
 
 This project was mainly built for educational purposes. The code is relatively simple and easy to understand. This
@@ -180,6 +188,8 @@ Also, some "features" are missing by design:
 
 In case you need a more "robust" websocket server written in PHP, please have a look at the excellent alternatives
 listed below.
+
+---
 
 ## Alternatives
 

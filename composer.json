@@ -8,11 +8,17 @@
         "bloatless"
     ],
     "license": "MIT",
-    "homepage": "https://bloatless.org",
+    "homepage": [
+        "https://bloatless.org",
+        "https://github.com/gueff/php-websocket"
+    ],
     "authors": [
         {
             "name": "Simon Samtleben",
             "email": "simon@bloatless.org"
+        },
+        {
+            "name": "Guido K.B.W. Ueffing"
         }
     ],
     "autoload": {
@@ -22,7 +28,7 @@
         }
     },
     "require": {
-        "php": "^8.0",
+        "php": ">=8.0.0 <=8.6.*",
         "ext-json": "*",
         "ext-sockets": "*",
         "psr/log": "^3.0"

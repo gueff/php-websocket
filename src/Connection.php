@@ -69,7 +69,7 @@ class Connection
         $tmp = explode(':', $socketName);
         $this->ip = $tmp[0];
         $this->port = (int) $tmp[1];
-        $this->connectionId = md5($this->ip . $this->port . spl_object_hash($this));
+        $this->connectionId = md5($this->ip . $this->port . spl_object_id($this));
 
         $this->log('Connected');
     }
