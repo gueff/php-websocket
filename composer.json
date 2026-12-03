@@ -10,13 +10,9 @@
     "license": "MIT",
     "homepage": "https://bloatless.org",
     "authors": [
-        {
-            "name": "Simon Samtleben",
-            "email": "simon@bloatless.org"
-        },
-        {
-            "name": "Guido K.B.W. Ueffing"
-        }
+        {"name": "Simon Samtleben", "homepage": "https://github.com/bloatless/php-websocket"},
+        {"name": "michelmelo", "homepage": "https://github.com/michelmelo/php-websocket"},
+        {"name": "Guido K.B.W. Ueffing", "homepage": "https://github.com/gueff/php-websocket"}
     ],
     "autoload": {
         "psr-4": {
